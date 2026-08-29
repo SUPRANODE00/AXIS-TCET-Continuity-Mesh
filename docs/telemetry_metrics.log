@@ -1,0 +1,4 @@
+NODE_ID   EXPOSURE_RISK   CONTINUTY_STATE   ADVOCACY_INDEX
+NODE-01   0.89            STABLE            1.00
+NODE-02   0.74            BUFFERED          0.95
+NODE-03   0.92            SECURED           0.98
